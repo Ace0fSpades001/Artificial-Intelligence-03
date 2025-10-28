@@ -1,0 +1,17 @@
+
+def factorial(number):
+    if number < 0:
+        return "wrong number. Enter a non-negative number."
+    elif number == 0 or number == 1:
+        return 1
+    else:
+        result = 1
+        i = 1
+        while i <= number:
+            result *= i
+            i += 1
+        return result
+
+print("Welcome to fimd the factorial of a number")
+num = int(input("Enter a non-negative integer: "))
+print(f"The factorial of {num} is {factorial(num)}")
